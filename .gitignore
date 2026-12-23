@@ -1,0 +1,35 @@
+# --- Python / OS ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# --- 原始数据集（体积大，保留本地） ---
+课程设计/任务3-图像去雾/
+课程设计/任务4-水下激光干涉图像增强/
+课程设计/任务5-干涉条纹扭曲校正/
+
+# --- 参考项目：权重、数据与推理输出（体积大，保留本地） ---
+参考项目/Dehamer/ckpts/
+参考项目/Dehamer/data/
+参考项目/Dehamer/NH_results/
+参考项目/Dehamer/NH_results_all/
+参考项目/DehazeFormer/nh_results/
+参考项目/DehazeFormer/nh_results_all/
+参考项目/DW-GAN/weights/
+参考项目/DW-GAN/nh_output/
+参考项目/DW-GAN/nh_input/
+参考项目/DW-GAN/nh_one/
+参考项目/DW-GAN/Image/
+参考项目/Two-branch/NTIRE2021_Test_Hazy/
+参考项目/Two-branch/images/
+
+# --- PG-Refine 推理/筛查输出（可由脚本重建，不纳入 Git；保留小体积权重与日志） ---
+前期调查/模型/PGRefine/pred_*/
+前期调查/模型/PGRefine/guard_*/
+前期调查/模型/PGRefine/review_smoke/
+前期调查/模型/PGRefine/盲评包_*/
+前期调查/模型/PGRefine/fold0_stage2/
+前期调查/模型/PGRefine/preview_*.jpg

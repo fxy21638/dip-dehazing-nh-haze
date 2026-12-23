@@ -1,0 +1,8 @@
+loading fusion_net ...
+loaded ./weights/dehaze.pkl | params=51.51M | ids=51..55 (5 imgs)
+51: DW-GAN 21.11 dB / 0.6478  (33.9s)  [1/5]
+52: DW-GAN 22.78 dB / 0.7424  (33.5s)  [2/5]
+53: DW-GAN 20.48 dB / 0.7033  (31.5s)  [3/5]
+54: DW-GAN 21.35 dB / 0.7405  (31.2s)  [4/5]
+55: DW-GAN 20.70 dB / 0.7351  (29.0s)  [5/5]
+DONE mean PSNR 21.28 dB / SSIM 0.7138 over 5 imgs

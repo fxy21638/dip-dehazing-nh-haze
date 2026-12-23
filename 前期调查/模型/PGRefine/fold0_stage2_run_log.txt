@@ -1,0 +1,48 @@
+train 40 val 10 (['05', '09', '11', '19', '22', '30', '33', '36', '40', '46'])
+loaded dataset in 8.7s
+PGRefine params = 141.3 k
+initialized from D:\05-个人数据\知识库\100-课程\数字图像处理\大作业\前期调查\模型\PGRefine\fold0\best.pt (epoch 8, val_psnr 23.890817070007323)
+ep 01 step 001 loss 0.0689 l1 0.0334 green 0.00007
+ep 01 step 020 loss 0.0760 l1 0.0348 green 0.00042
+ep 01 step 040 loss 0.0783 l1 0.0387 green 0.00063
+ep 01 step 060 loss 0.0794 l1 0.0338 green 0.00048
+ep 01 step 080 loss 0.0804 l1 0.0479 green 0.00039
+ep 01 step 100 loss 0.0707 l1 0.0344 green 0.00053
+ep 01 step 120 loss 0.0770 l1 0.0379 green 0.00041
+ep 01 step 140 loss 0.0757 l1 0.0498 green 0.00009
+ep 01 step 160 loss 0.0825 l1 0.0350 green 0.00039
+ep 01 step 180 loss 0.0789 l1 0.0302 green 0.00007
+[val] ep 01 PSNR 23.7673 SSIM 0.6851  (34.4s)
+[val baseline DF] PSNR 23.7747 SSIM 0.6774
+ep 02 step 001 loss 0.0941 l1 0.0468 green 0.00039
+ep 02 step 020 loss 0.0810 l1 0.0405 green 0.00038
+ep 02 step 040 loss 0.0790 l1 0.0377 green 0.00043
+ep 02 step 060 loss 0.0807 l1 0.0391 green 0.00010
+ep 02 step 080 loss 0.0767 l1 0.0414 green 0.00010
+ep 02 step 100 loss 0.0807 l1 0.0409 green 0.00057
+ep 02 step 120 loss 0.0758 l1 0.0314 green 0.00015
+ep 02 step 140 loss 0.0771 l1 0.0471 green 0.00176
+ep 02 step 160 loss 0.0760 l1 0.0511 green 0.00036
+ep 02 step 180 loss 0.0795 l1 0.0473 green 0.00028
+[val] ep 02 PSNR 23.7841 SSIM 0.6849  (33.5s)
+ep 03 step 001 loss 0.0858 l1 0.0415 green 0.00021
+ep 03 step 020 loss 0.0777 l1 0.0419 green 0.00082
+ep 03 step 040 loss 0.0772 l1 0.0383 green 0.00021
+ep 03 step 060 loss 0.0772 l1 0.0399 green 0.00044
+ep 03 step 080 loss 0.0763 l1 0.0425 green 0.00021
+ep 03 step 100 loss 0.0761 l1 0.0352 green 0.00019
+ep 03 step 120 loss 0.0806 l1 0.0466 green 0.00008
+ep 03 step 140 loss 0.0770 l1 0.0436 green 0.00006
+ep 03 step 160 loss 0.0793 l1 0.0354 green 0.00017
+ep 03 step 180 loss 0.0806 l1 0.0335 green 0.00017
+[val] ep 03 PSNR 23.7836 SSIM 0.6852  (34.0s)
+ep 04 step 001 loss 0.0544 l1 0.0272 green 0.00032
+ep 04 step 020 loss 0.0770 l1 0.0306 green 0.00010
+ep 04 step 040 loss 0.0754 l1 0.0452 green 0.00039
+ep 04 step 060 loss 0.0737 l1 0.0436 green 0.00033
+ep 04 step 080 loss 0.0762 l1 0.0339 green 0.00012
+ep 04 step 100 loss 0.0825 l1 0.0444 green 0.00035
+ep 04 step 120 loss 0.0763 l1 0.0410 green 0.00014
+ep 04 step 140 loss 0.0773 l1 0.0374 green 0.00007
+ep 04 step 160 loss 0.0761 l1 0.0438 green 0.00027
+ep 04 step 180 loss 0.0716 l1 0.0491 green 0.00017

@@ -1,0 +1,42 @@
+train 40 val 10 (['05', '09', '11', '19', '22', '30', '33', '36', '40', '46'])
+loaded dataset in 8.8s
+PGRefine params = 141.3 k
+initialized from D:\05-个人数据\知识库\100-课程\数字图像处理\大作业\前期调查\模型\PGRefine\fold0\best.pt (epoch 8, val_psnr 23.890817070007323)
+ep 01 step 001 loss 0.0576 l1 0.0334 green 0.00007
+ep 01 step 020 loss 0.0632 l1 0.0346 green 0.00035
+ep 01 step 040 loss 0.0661 l1 0.0382 green 0.00057
+ep 01 step 060 loss 0.0661 l1 0.0334 green 0.00041
+ep 01 step 080 loss 0.0684 l1 0.0467 green 0.00029
+ep 01 step 100 loss 0.0599 l1 0.0342 green 0.00046
+ep 01 step 120 loss 0.0660 l1 0.0368 green 0.00033
+ep 01 step 140 loss 0.0631 l1 0.0491 green 0.00007
+ep 01 step 160 loss 0.0702 l1 0.0342 green 0.00028
+ep 01 step 180 loss 0.0672 l1 0.0286 green 0.00006
+ep 01 step 200 loss 0.0691 l1 0.0388 green 0.00028
+[val] ep 01 PSNR 23.8990 SSIM 0.6872  (34.2s)
+[val baseline DF] PSNR 23.7747 SSIM 0.6774
+ep 02 step 001 loss 0.0620 l1 0.0343 green 0.00051
+ep 02 step 020 loss 0.0668 l1 0.0377 green 0.00028
+ep 02 step 040 loss 0.0693 l1 0.0386 green 0.00007
+ep 02 step 060 loss 0.0654 l1 0.0398 green 0.00008
+ep 02 step 080 loss 0.0677 l1 0.0400 green 0.00048
+ep 02 step 100 loss 0.0645 l1 0.0303 green 0.00012
+ep 02 step 120 loss 0.0656 l1 0.0459 green 0.00130
+ep 02 step 140 loss 0.0645 l1 0.0506 green 0.00031
+ep 02 step 160 loss 0.0680 l1 0.0453 green 0.00017
+ep 02 step 180 loss 0.0664 l1 0.0416 green 0.00074
+ep 02 step 200 loss 0.0654 l1 0.0385 green 0.00016
+[val] ep 02 PSNR 23.8960 SSIM 0.6874  (34.3s)
+ep 03 step 001 loss 0.0644 l1 0.0385 green 0.00045
+ep 03 step 020 loss 0.0657 l1 0.0388 green 0.00037
+ep 03 step 040 loss 0.0659 l1 0.0422 green 0.00016
+ep 03 step 060 loss 0.0648 l1 0.0338 green 0.00017
+ep 03 step 080 loss 0.0687 l1 0.0450 green 0.00009
+ep 03 step 100 loss 0.0643 l1 0.0418 green 0.00004
+ep 03 step 120 loss 0.0673 l1 0.0341 green 0.00014
+ep 03 step 140 loss 0.0685 l1 0.0330 green 0.00013
+ep 03 step 160 loss 0.0659 l1 0.0307 green 0.00008
+ep 03 step 180 loss 0.0646 l1 0.0446 green 0.00033
+ep 03 step 200 loss 0.0622 l1 0.0423 green 0.00021
+[val] ep 03 PSNR 23.9019 SSIM 0.6878  (34.1s)
+done. best val psnr 23.901861000061036

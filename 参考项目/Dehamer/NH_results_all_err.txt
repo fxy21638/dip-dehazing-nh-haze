@@ -1,0 +1,8 @@
+D:\05-个人数据\知识库\100-课程\数字图像处理\大作业\参考项目\Dehamer\run_all_nh_cpu.py:5: SyntaxWarning: invalid escape sequence '\D'
+  用法（在 参考项目\Dehamer 目录下）：
+C:\Users\21638\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.sessions\38461609022247938\agents\m_0cwrFgerL0t\.venv\Lib\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\21638\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.sessions\38461609022247938\agents\m_0cwrFgerL0t\.venv\Lib\site-packages\torch\functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4211.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+C:\Users\21638\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.sessions\38461609022247938\agents\m_0cwrFgerL0t\.venv\Lib\site-packages\torch\nn\modules\module.py:1799: UserWarning: input's size at dim=1 does not match num_features. You can silence this warning by not passing in num_features, which is not used because affine=False
+  return forward_call(*args, **kwargs)

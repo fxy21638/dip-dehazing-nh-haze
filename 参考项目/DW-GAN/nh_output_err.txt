@@ -1,0 +1,2 @@
+D:\05-个人数据\知识库\100-课程\数字图像处理\大作业\参考项目\DW-GAN\run_dwgan_nh.py:4: SyntaxWarning: invalid escape sequence '\.'
+  python run_dwgan_nh.py --data-dir ..\..\课程设计\任务3-图像去雾 --out-dir nh_output --ids 51-55
