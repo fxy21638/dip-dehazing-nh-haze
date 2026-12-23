@@ -20,6 +20,7 @@
 - 候选：PG-Refine（141.3k 参数，`fold0_stage1b/best.pt`）+ 安全守护（`13_pg_guard.py`，参数：`sat_match=1.0, sat_extra=0.01, dark_clamp=1.0, dark_thr=0.03, dehalo=0.06`）
 - 51–55 最终一次测试：PSNR **24.5160**（+0.1741 dB）、SSIM **0.7413**（+0.0089）、ΔE00 **5.1241**（基线 5.1512）、GSI −15.7%；严格“两类失真指标改善≥10%”闸门尚未完全通过，盲评未完成。
 - 详细结果见 `前期调查/任务三_第二轮执行结果_阶段报告.md`。
+- 全量 55 张统一复跑（2026-12-23）：PSNR **24.9494**（基线合并值 24.8102，+0.1392 dB）、SSIM **0.7479**（+0.0076）、ΔE00 **4.8025**（−0.0077）；逐图四栏合成图在 `前期调查/图/全量55张对比/`（55 张单图 + 5 张分页总览，可由 `15_full55_compare.py` 重建）。
 
 ## 复现命令（节选）
 
@@ -35,6 +36,21 @@ python 前期调查\脚本\13_pg_guard.py --data-dir 课程设计\任务3-图像
   --pred-dir 前期调查\模型\PGRefine\pred_fold0_stage1b --ids 01-50 `
   --out-dir 前期调查\模型\PGRefine\pred_stage1b_guard_v2 --suffix guard `
   --sat-match 1.0 --sat-extra 0.01 --dark-clamp 1.0 --dark-thr 0.03 --dehalo 0.06
+
+# 全量 55 张推理 → 安全守护 → 指标 → 四栏对比图
+python 前期调查\脚本\12_pg_refine_infer.py --ckpt 前期调查\模型\PGRefine\fold0_stage1b\best.pt `
+  --ids 01-55 --out-dir 前期调查\模型\PGRefine\pred_full55_final
+python 前期调查\脚本\13_pg_guard.py --data-dir 课程设计\任务3-图像去雾 `
+  --base-dir 参考项目\DehazeFormer\nh_results_all `
+  --pred-dir 前期调查\模型\PGRefine\pred_full55_final --ids 01-55 `
+  --out-dir 前期调查\模型\PGRefine\pred_full55_final_guard --suffix guard `
+  --sat-match 1.0 --sat-extra 0.01 --dark-clamp 1.0 --dark-thr 0.03 --dehalo 0.06 --fog-gain 0.0
+python 前期调查\脚本\09_评价体系v2.py --data-dir 课程设计\任务3-图像去雾 `
+  --pred-dir 前期调查\模型\PGRefine\pred_full55_final_guard --pattern "{id}_guard.png" `
+  --ids all --out-csv 前期调查\数据\metrics_v2\PGRefine_final_full55.csv --label "PG-Refine+guard"
+python 前期调查\脚本\15_full55_compare.py `
+  --cand-dir 前期调查\模型\PGRefine\pred_full55_final_guard --ids 01-55 `
+  --out-dir 前期调查\图\全量55张对比
 ```
 
 ## 说明
