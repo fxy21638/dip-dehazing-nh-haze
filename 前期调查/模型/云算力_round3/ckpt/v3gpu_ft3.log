@@ -1,0 +1,304 @@
+train 40 val 10 ['05', '09', '11', '19', '22', '30', '33', '36', '40', '46']
+loaded dataset in 9.9s (df_dir=out/ft3)
+PGRefineV3 params = 498.5 k
+ep 01 step 001 loss 0.0878 l1 0.0396 grad 0.0130 reg 0.0146
+ep 01 step 050 loss 0.0913 l1 0.0342 grad 0.0125 reg 0.0067
+ep 01 step 100 loss 0.0942 l1 0.0364 grad 0.0136 reg 0.0051
+ep 01 step 150 loss 0.0936 l1 0.0312 grad 0.0112 reg 0.0047
+ep 01 step 200 loss 0.0924 l1 0.0362 grad 0.0134 reg 0.0058
+ep 01 step 250 loss 0.0919 l1 0.0338 grad 0.0124 reg 0.0059
+ep 01 step 300 loss 0.0912 l1 0.0410 grad 0.0152 reg 0.0078
+ep 01 step 350 loss 0.0910 l1 0.0434 grad 0.0165 reg 0.0081
+ep 01 step 400 loss 0.0902 l1 0.0539 grad 0.0207 reg 0.0089
+[val] ep 01 PSNR 23.8670 SSIM 0.6918 HP 0.877 (train 39s, val 9s)
+ep 02 step 001 loss 0.0733 l1 0.0343 grad 0.0122 reg 0.0065
+ep 02 step 050 loss 0.0905 l1 0.0330 grad 0.0121 reg 0.0080
+ep 02 step 100 loss 0.0901 l1 0.0365 grad 0.0132 reg 0.0074
+ep 02 step 150 loss 0.0894 l1 0.0402 grad 0.0155 reg 0.0089
+ep 02 step 200 loss 0.0929 l1 0.0300 grad 0.0107 reg 0.0063
+ep 02 step 250 loss 0.0889 l1 0.0335 grad 0.0118 reg 0.0075
+ep 02 step 300 loss 0.0903 l1 0.0341 grad 0.0122 reg 0.0080
+ep 02 step 350 loss 0.0922 l1 0.0345 grad 0.0129 reg 0.0066
+ep 02 step 400 loss 0.0881 l1 0.0357 grad 0.0135 reg 0.0095
+[val] ep 02 PSNR 23.9280 SSIM 0.6964 HP 0.892 (train 35s, val 9s)
+ep 03 step 001 loss 0.0811 l1 0.0390 grad 0.0140 reg 0.0098
+ep 03 step 050 loss 0.0909 l1 0.0402 grad 0.0146 reg 0.0088
+ep 03 step 100 loss 0.0890 l1 0.0388 grad 0.0142 reg 0.0087
+ep 03 step 150 loss 0.0892 l1 0.0367 grad 0.0141 reg 0.0075
+ep 03 step 200 loss 0.0890 l1 0.0372 grad 0.0137 reg 0.0093
+ep 03 step 250 loss 0.0905 l1 0.0417 grad 0.0155 reg 0.0086
+ep 03 step 300 loss 0.0907 l1 0.0359 grad 0.0134 reg 0.0082
+ep 03 step 350 loss 0.0904 l1 0.0388 grad 0.0145 reg 0.0101
+ep 03 step 400 loss 0.0889 l1 0.0387 grad 0.0144 reg 0.0093
+[val] ep 03 PSNR 23.9333 SSIM 0.6979 HP 0.899 (train 34s, val 8s)
+ep 04 step 001 loss 0.1006 l1 0.0414 grad 0.0157 reg 0.0094
+ep 04 step 050 loss 0.0947 l1 0.0380 grad 0.0139 reg 0.0097
+ep 04 step 100 loss 0.0894 l1 0.0360 grad 0.0137 reg 0.0092
+ep 04 step 150 loss 0.0925 l1 0.0338 grad 0.0128 reg 0.0071
+ep 04 step 200 loss 0.0907 l1 0.0434 grad 0.0158 reg 0.0115
+ep 04 step 250 loss 0.0887 l1 0.0433 grad 0.0163 reg 0.0122
+ep 04 step 300 loss 0.0876 l1 0.0337 grad 0.0121 reg 0.0070
+ep 04 step 350 loss 0.0902 l1 0.0424 grad 0.0161 reg 0.0095
+ep 04 step 400 loss 0.0869 l1 0.0396 grad 0.0149 reg 0.0091
+[val] ep 04 PSNR 23.9659 SSIM 0.6970 HP 0.886 (train 33s, val 8s)
+ep 05 step 001 loss 0.0659 l1 0.0322 grad 0.0118 reg 0.0086
+ep 05 step 050 loss 0.0885 l1 0.0412 grad 0.0153 reg 0.0108
+ep 05 step 100 loss 0.0899 l1 0.0322 grad 0.0118 reg 0.0068
+ep 05 step 150 loss 0.0890 l1 0.0395 grad 0.0150 reg 0.0113
+ep 05 step 200 loss 0.0900 l1 0.0432 grad 0.0161 reg 0.0133
+ep 05 step 250 loss 0.0895 l1 0.0329 grad 0.0122 reg 0.0093
+ep 05 step 300 loss 0.0906 l1 0.0362 grad 0.0134 reg 0.0106
+ep 05 step 350 loss 0.0870 l1 0.0319 grad 0.0117 reg 0.0076
+ep 05 step 400 loss 0.0907 l1 0.0305 grad 0.0110 reg 0.0081
+[val] ep 05 PSNR 23.9668 SSIM 0.6981 HP 0.887 (train 33s, val 8s)
+ep 06 step 001 loss 0.0822 l1 0.0339 grad 0.0125 reg 0.0094
+ep 06 step 050 loss 0.0890 l1 0.0312 grad 0.0115 reg 0.0092
+ep 06 step 100 loss 0.0901 l1 0.0340 grad 0.0125 reg 0.0114
+ep 06 step 150 loss 0.0918 l1 0.0334 grad 0.0128 reg 0.0075
+ep 06 step 200 loss 0.0900 l1 0.0335 grad 0.0128 reg 0.0085
+ep 06 step 250 loss 0.0906 l1 0.0375 grad 0.0147 reg 0.0101
+ep 06 step 300 loss 0.0892 l1 0.0366 grad 0.0138 reg 0.0082
+ep 06 step 350 loss 0.0897 l1 0.0456 grad 0.0172 reg 0.0119
+ep 06 step 400 loss 0.0874 l1 0.0356 grad 0.0137 reg 0.0102
+[val] ep 06 PSNR 23.9889 SSIM 0.7013 HP 0.887 (train 35s, val 8s)
+ep 07 step 001 loss 0.0877 l1 0.0323 grad 0.0120 reg 0.0094
+ep 07 step 050 loss 0.0881 l1 0.0445 grad 0.0171 reg 0.0136
+ep 07 step 100 loss 0.0869 l1 0.0365 grad 0.0134 reg 0.0086
+ep 07 step 150 loss 0.0890 l1 0.0432 grad 0.0161 reg 0.0107
+ep 07 step 200 loss 0.0865 l1 0.0342 grad 0.0125 reg 0.0099
+ep 07 step 250 loss 0.0858 l1 0.0347 grad 0.0124 reg 0.0092
+ep 07 step 300 loss 0.0901 l1 0.0346 grad 0.0127 reg 0.0101
+ep 07 step 350 loss 0.0841 l1 0.0348 grad 0.0125 reg 0.0102
+ep 07 step 400 loss 0.0872 l1 0.0371 grad 0.0140 reg 0.0118
+[val] ep 07 PSNR 23.9361 SSIM 0.7003 HP 0.906 (train 34s, val 8s)
+ep 08 step 001 loss 0.1006 l1 0.0407 grad 0.0151 reg 0.0109
+ep 08 step 050 loss 0.0926 l1 0.0334 grad 0.0129 reg 0.0093
+ep 08 step 100 loss 0.0853 l1 0.0338 grad 0.0128 reg 0.0107
+ep 08 step 150 loss 0.0892 l1 0.0410 grad 0.0159 reg 0.0124
+ep 08 step 200 loss 0.0859 l1 0.0412 grad 0.0156 reg 0.0122
+ep 08 step 250 loss 0.0871 l1 0.0375 grad 0.0134 reg 0.0110
+ep 08 step 300 loss 0.0893 l1 0.0329 grad 0.0126 reg 0.0097
+ep 08 step 350 loss 0.0868 l1 0.0369 grad 0.0134 reg 0.0105
+ep 08 step 400 loss 0.0856 l1 0.0422 grad 0.0155 reg 0.0111
+[val] ep 08 PSNR 24.0081 SSIM 0.7011 HP 0.884 (train 31s, val 8s)
+ep 09 step 001 loss 0.0789 l1 0.0367 grad 0.0134 reg 0.0095
+ep 09 step 050 loss 0.0865 l1 0.0395 grad 0.0146 reg 0.0137
+ep 09 step 100 loss 0.0896 l1 0.0439 grad 0.0159 reg 0.0146
+ep 09 step 150 loss 0.0879 l1 0.0407 grad 0.0151 reg 0.0118
+ep 09 step 200 loss 0.0873 l1 0.0345 grad 0.0121 reg 0.0119
+ep 09 step 250 loss 0.0864 l1 0.0311 grad 0.0110 reg 0.0087
+ep 09 step 300 loss 0.0880 l1 0.0421 grad 0.0160 reg 0.0114
+ep 09 step 350 loss 0.0877 l1 0.0372 grad 0.0135 reg 0.0120
+ep 09 step 400 loss 0.0887 l1 0.0455 grad 0.0180 reg 0.0111
+[val] ep 09 PSNR 24.0318 SSIM 0.7025 HP 0.885 (train 28s, val 8s)
+ep 10 step 001 loss 0.0867 l1 0.0352 grad 0.0134 reg 0.0094
+ep 10 step 050 loss 0.0909 l1 0.0393 grad 0.0143 reg 0.0135
+ep 10 step 100 loss 0.0861 l1 0.0389 grad 0.0142 reg 0.0099
+ep 10 step 150 loss 0.0895 l1 0.0405 grad 0.0155 reg 0.0112
+ep 10 step 200 loss 0.0872 l1 0.0420 grad 0.0158 reg 0.0111
+ep 10 step 250 loss 0.0865 l1 0.0325 grad 0.0119 reg 0.0082
+ep 10 step 300 loss 0.0885 l1 0.0383 grad 0.0141 reg 0.0099
+ep 10 step 350 loss 0.0893 l1 0.0409 grad 0.0154 reg 0.0118
+ep 10 step 400 loss 0.0908 l1 0.0353 grad 0.0128 reg 0.0130
+[val] ep 10 PSNR 23.9752 SSIM 0.7033 HP 0.909 (train 28s, val 8s)
+ep 11 step 001 loss 0.1000 l1 0.0433 grad 0.0160 reg 0.0142
+ep 11 step 050 loss 0.0857 l1 0.0426 grad 0.0169 reg 0.0127
+ep 11 step 100 loss 0.0890 l1 0.0418 grad 0.0158 reg 0.0133
+ep 11 step 150 loss 0.0841 l1 0.0407 grad 0.0145 reg 0.0120
+ep 11 step 200 loss 0.0859 l1 0.0348 grad 0.0129 reg 0.0101
+ep 11 step 250 loss 0.0888 l1 0.0347 grad 0.0135 reg 0.0124
+ep 11 step 300 loss 0.0876 l1 0.0334 grad 0.0130 reg 0.0099
+ep 11 step 350 loss 0.0884 l1 0.0409 grad 0.0148 reg 0.0122
+ep 11 step 400 loss 0.0913 l1 0.0366 grad 0.0137 reg 0.0117
+[val] ep 11 PSNR 23.9951 SSIM 0.7038 HP 0.905 (train 27s, val 8s)
+ep 12 step 001 loss 0.0969 l1 0.0402 grad 0.0148 reg 0.0140
+ep 12 step 050 loss 0.0844 l1 0.0321 grad 0.0115 reg 0.0090
+ep 12 step 100 loss 0.0883 l1 0.0392 grad 0.0148 reg 0.0116
+ep 12 step 150 loss 0.0827 l1 0.0376 grad 0.0135 reg 0.0109
+ep 12 step 200 loss 0.0839 l1 0.0263 grad 0.0095 reg 0.0074
+ep 12 step 250 loss 0.0880 l1 0.0454 grad 0.0165 reg 0.0127
+ep 12 step 300 loss 0.0861 l1 0.0335 grad 0.0128 reg 0.0105
+ep 12 step 350 loss 0.0860 l1 0.0395 grad 0.0152 reg 0.0120
+ep 12 step 400 loss 0.0881 l1 0.0370 grad 0.0136 reg 0.0112
+[val] ep 12 PSNR 24.0343 SSIM 0.7036 HP 0.894 (train 28s, val 8s)
+ep 13 step 001 loss 0.1034 l1 0.0404 grad 0.0155 reg 0.0119
+ep 13 step 050 loss 0.0876 l1 0.0425 grad 0.0157 reg 0.0133
+ep 13 step 100 loss 0.0891 l1 0.0336 grad 0.0126 reg 0.0094
+ep 13 step 150 loss 0.0902 l1 0.0463 grad 0.0178 reg 0.0163
+ep 13 step 200 loss 0.0848 l1 0.0393 grad 0.0144 reg 0.0129
+ep 13 step 250 loss 0.0852 l1 0.0364 grad 0.0135 reg 0.0114
+ep 13 step 300 loss 0.0873 l1 0.0370 grad 0.0136 reg 0.0105
+ep 13 step 350 loss 0.0855 l1 0.0337 grad 0.0123 reg 0.0099
+ep 13 step 400 loss 0.0874 l1 0.0363 grad 0.0129 reg 0.0104
+[val] ep 13 PSNR 24.0777 SSIM 0.7024 HP 0.879 (train 27s, val 8s)
+ep 14 step 001 loss 0.0882 l1 0.0376 grad 0.0142 reg 0.0112
+ep 14 step 050 loss 0.0877 l1 0.0333 grad 0.0121 reg 0.0116
+ep 14 step 100 loss 0.0864 l1 0.0418 grad 0.0159 reg 0.0156
+ep 14 step 150 loss 0.0852 l1 0.0373 grad 0.0136 reg 0.0104
+ep 14 step 200 loss 0.0864 l1 0.0275 grad 0.0100 reg 0.0080
+ep 14 step 250 loss 0.0878 l1 0.0392 grad 0.0148 reg 0.0126
+ep 14 step 300 loss 0.0834 l1 0.0347 grad 0.0123 reg 0.0116
+ep 14 step 350 loss 0.0865 l1 0.0341 grad 0.0120 reg 0.0125
+ep 14 step 400 loss 0.0869 l1 0.0329 grad 0.0121 reg 0.0109
+[val] ep 14 PSNR 23.9803 SSIM 0.7031 HP 0.902 (train 26s, val 8s)
+ep 15 step 001 loss 0.0836 l1 0.0352 grad 0.0127 reg 0.0103
+ep 15 step 050 loss 0.0869 l1 0.0371 grad 0.0137 reg 0.0120
+ep 15 step 100 loss 0.0874 l1 0.0370 grad 0.0134 reg 0.0108
+ep 15 step 150 loss 0.0861 l1 0.0399 grad 0.0156 reg 0.0132
+ep 15 step 200 loss 0.0857 l1 0.0358 grad 0.0135 reg 0.0121
+ep 15 step 250 loss 0.0886 l1 0.0345 grad 0.0124 reg 0.0099
+ep 15 step 300 loss 0.0864 l1 0.0334 grad 0.0124 reg 0.0102
+ep 15 step 350 loss 0.0854 l1 0.0318 grad 0.0117 reg 0.0087
+ep 15 step 400 loss 0.0889 l1 0.0411 grad 0.0157 reg 0.0154
+[val] ep 15 PSNR 23.9490 SSIM 0.7044 HP 0.923 (train 28s, val 8s)
+ep 16 step 001 loss 0.1093 l1 0.0451 grad 0.0170 reg 0.0151
+ep 16 step 050 loss 0.0861 l1 0.0365 grad 0.0139 reg 0.0130
+ep 16 step 100 loss 0.0870 l1 0.0395 grad 0.0148 reg 0.0140
+ep 16 step 150 loss 0.0850 l1 0.0354 grad 0.0131 reg 0.0129
+ep 16 step 200 loss 0.0853 l1 0.0375 grad 0.0129 reg 0.0140
+ep 16 step 250 loss 0.0862 l1 0.0431 grad 0.0165 reg 0.0133
+ep 16 step 300 loss 0.0875 l1 0.0380 grad 0.0142 reg 0.0118
+ep 16 step 350 loss 0.0876 l1 0.0403 grad 0.0150 reg 0.0135
+ep 16 step 400 loss 0.0842 l1 0.0367 grad 0.0137 reg 0.0116
+[val] ep 16 PSNR 24.0306 SSIM 0.7054 HP 0.906 (train 27s, val 8s)
+ep 17 step 001 loss 0.0928 l1 0.0391 grad 0.0159 reg 0.0133
+ep 17 step 050 loss 0.0860 l1 0.0352 grad 0.0130 reg 0.0112
+ep 17 step 100 loss 0.0871 l1 0.0293 grad 0.0105 reg 0.0096
+ep 17 step 150 loss 0.0859 l1 0.0343 grad 0.0126 reg 0.0112
+ep 17 step 200 loss 0.0856 l1 0.0347 grad 0.0137 reg 0.0112
+ep 17 step 250 loss 0.0872 l1 0.0293 grad 0.0108 reg 0.0096
+ep 17 step 300 loss 0.0844 l1 0.0353 grad 0.0130 reg 0.0109
+ep 17 step 350 loss 0.0853 l1 0.0376 grad 0.0138 reg 0.0101
+ep 17 step 400 loss 0.0836 l1 0.0351 grad 0.0131 reg 0.0101
+[val] ep 17 PSNR 24.0460 SSIM 0.7052 HP 0.906 (train 28s, val 8s)
+ep 18 step 001 loss 0.1091 l1 0.0466 grad 0.0170 reg 0.0126
+ep 18 step 050 loss 0.0869 l1 0.0413 grad 0.0158 reg 0.0124
+ep 18 step 100 loss 0.0860 l1 0.0383 grad 0.0144 reg 0.0113
+ep 18 step 150 loss 0.0880 l1 0.0303 grad 0.0103 reg 0.0093
+ep 18 step 200 loss 0.0854 l1 0.0404 grad 0.0154 reg 0.0141
+ep 18 step 250 loss 0.0867 l1 0.0372 grad 0.0137 reg 0.0118
+ep 18 step 300 loss 0.0877 l1 0.0370 grad 0.0140 reg 0.0114
+ep 18 step 350 loss 0.0865 l1 0.0335 grad 0.0119 reg 0.0119
+ep 18 step 400 loss 0.0878 l1 0.0335 grad 0.0123 reg 0.0105
+[val] ep 18 PSNR 24.0555 SSIM 0.7057 HP 0.903 (train 28s, val 8s)
+ep 19 step 001 loss 0.0772 l1 0.0337 grad 0.0122 reg 0.0098
+ep 19 step 050 loss 0.0890 l1 0.0365 grad 0.0139 reg 0.0119
+ep 19 step 100 loss 0.0855 l1 0.0394 grad 0.0146 reg 0.0136
+ep 19 step 150 loss 0.0877 l1 0.0324 grad 0.0115 reg 0.0096
+ep 19 step 200 loss 0.0863 l1 0.0330 grad 0.0120 reg 0.0101
+ep 19 step 250 loss 0.0853 l1 0.0394 grad 0.0152 reg 0.0112
+ep 19 step 300 loss 0.0879 l1 0.0380 grad 0.0137 reg 0.0112
+ep 19 step 350 loss 0.0853 l1 0.0372 grad 0.0140 reg 0.0130
+ep 19 step 400 loss 0.0859 l1 0.0345 grad 0.0120 reg 0.0128
+[val] ep 19 PSNR 23.9915 SSIM 0.7056 HP 0.918 (train 29s, val 8s)
+ep 20 step 001 loss 0.0848 l1 0.0376 grad 0.0135 reg 0.0144
+ep 20 step 050 loss 0.0887 l1 0.0359 grad 0.0135 reg 0.0137
+ep 20 step 100 loss 0.0868 l1 0.0347 grad 0.0133 reg 0.0106
+ep 20 step 150 loss 0.0861 l1 0.0353 grad 0.0134 reg 0.0114
+ep 20 step 200 loss 0.0847 l1 0.0424 grad 0.0159 reg 0.0146
+ep 20 step 250 loss 0.0866 l1 0.0382 grad 0.0145 reg 0.0106
+ep 20 step 300 loss 0.0873 l1 0.0303 grad 0.0110 reg 0.0085
+ep 20 step 350 loss 0.0877 l1 0.0370 grad 0.0139 reg 0.0121
+ep 20 step 400 loss 0.0859 l1 0.0400 grad 0.0145 reg 0.0135
+[val] ep 20 PSNR 24.0394 SSIM 0.7057 HP 0.905 (train 28s, val 8s)
+ep 21 step 001 loss 0.0934 l1 0.0375 grad 0.0143 reg 0.0127
+ep 21 step 050 loss 0.0850 l1 0.0379 grad 0.0140 reg 0.0115
+ep 21 step 100 loss 0.0856 l1 0.0363 grad 0.0136 reg 0.0113
+ep 21 step 150 loss 0.0871 l1 0.0394 grad 0.0151 reg 0.0115
+ep 21 step 200 loss 0.0878 l1 0.0318 grad 0.0113 reg 0.0095
+ep 21 step 250 loss 0.0880 l1 0.0348 grad 0.0134 reg 0.0104
+ep 21 step 300 loss 0.0856 l1 0.0372 grad 0.0139 reg 0.0117
+ep 21 step 350 loss 0.0878 l1 0.0380 grad 0.0140 reg 0.0106
+ep 21 step 400 loss 0.0861 l1 0.0294 grad 0.0108 reg 0.0109
+[val] ep 21 PSNR 24.0219 SSIM 0.7062 HP 0.911 (train 27s, val 8s)
+ep 22 step 001 loss 0.0967 l1 0.0400 grad 0.0151 reg 0.0129
+ep 22 step 050 loss 0.0882 l1 0.0386 grad 0.0149 reg 0.0155
+ep 22 step 100 loss 0.0874 l1 0.0384 grad 0.0144 reg 0.0139
+ep 22 step 150 loss 0.0849 l1 0.0352 grad 0.0134 reg 0.0117
+ep 22 step 200 loss 0.0868 l1 0.0433 grad 0.0159 reg 0.0148
+ep 22 step 250 loss 0.0870 l1 0.0348 grad 0.0126 reg 0.0116
+ep 22 step 300 loss 0.0867 l1 0.0330 grad 0.0121 reg 0.0106
+ep 22 step 350 loss 0.0829 l1 0.0377 grad 0.0136 reg 0.0108
+ep 22 step 400 loss 0.0851 l1 0.0403 grad 0.0143 reg 0.0146
+[val] ep 22 PSNR 23.9799 SSIM 0.7050 HP 0.915 (train 27s, val 8s)
+ep 23 step 001 loss 0.0717 l1 0.0287 grad 0.0102 reg 0.0095
+ep 23 step 050 loss 0.0843 l1 0.0452 grad 0.0164 reg 0.0133
+ep 23 step 100 loss 0.0873 l1 0.0303 grad 0.0105 reg 0.0084
+ep 23 step 150 loss 0.0858 l1 0.0313 grad 0.0118 reg 0.0105
+ep 23 step 200 loss 0.0853 l1 0.0386 grad 0.0149 reg 0.0124
+ep 23 step 250 loss 0.0836 l1 0.0327 grad 0.0120 reg 0.0094
+ep 23 step 300 loss 0.0861 l1 0.0342 grad 0.0128 reg 0.0113
+ep 23 step 350 loss 0.0835 l1 0.0313 grad 0.0117 reg 0.0100
+ep 23 step 400 loss 0.0889 l1 0.0370 grad 0.0148 reg 0.0126
+[val] ep 23 PSNR 24.0426 SSIM 0.7062 HP 0.907 (train 27s, val 8s)
+ep 24 step 001 loss 0.0810 l1 0.0344 grad 0.0122 reg 0.0107
+ep 24 step 050 loss 0.0848 l1 0.0324 grad 0.0117 reg 0.0111
+ep 24 step 100 loss 0.0875 l1 0.0356 grad 0.0133 reg 0.0106
+ep 24 step 150 loss 0.0839 l1 0.0393 grad 0.0151 reg 0.0133
+ep 24 step 200 loss 0.0854 l1 0.0370 grad 0.0142 reg 0.0106
+ep 24 step 250 loss 0.0864 l1 0.0330 grad 0.0125 reg 0.0108
+ep 24 step 300 loss 0.0865 l1 0.0354 grad 0.0133 reg 0.0132
+ep 24 step 350 loss 0.0882 l1 0.0407 grad 0.0152 reg 0.0148
+ep 24 step 400 loss 0.0875 l1 0.0363 grad 0.0141 reg 0.0147
+[val] ep 24 PSNR 24.0262 SSIM 0.7066 HP 0.914 (train 27s, val 8s)
+ep 25 step 001 loss 0.0637 l1 0.0303 grad 0.0108 reg 0.0113
+ep 25 step 050 loss 0.0844 l1 0.0330 grad 0.0127 reg 0.0109
+ep 25 step 100 loss 0.0846 l1 0.0402 grad 0.0153 reg 0.0127
+ep 25 step 150 loss 0.0856 l1 0.0414 grad 0.0151 reg 0.0130
+ep 25 step 200 loss 0.0867 l1 0.0320 grad 0.0116 reg 0.0112
+ep 25 step 250 loss 0.0877 l1 0.0479 grad 0.0182 reg 0.0180
+ep 25 step 300 loss 0.0856 l1 0.0313 grad 0.0112 reg 0.0099
+ep 25 step 350 loss 0.0847 l1 0.0288 grad 0.0106 reg 0.0095
+ep 25 step 400 loss 0.0869 l1 0.0386 grad 0.0136 reg 0.0114
+[val] ep 25 PSNR 24.0389 SSIM 0.7058 HP 0.906 (train 26s, val 8s)
+ep 26 step 001 loss 0.0793 l1 0.0366 grad 0.0128 reg 0.0135
+ep 26 step 050 loss 0.0876 l1 0.0353 grad 0.0124 reg 0.0130
+ep 26 step 100 loss 0.0838 l1 0.0382 grad 0.0142 reg 0.0117
+ep 26 step 150 loss 0.0860 l1 0.0383 grad 0.0142 reg 0.0129
+ep 26 step 200 loss 0.0857 l1 0.0309 grad 0.0114 reg 0.0107
+ep 26 step 250 loss 0.0849 l1 0.0368 grad 0.0140 reg 0.0118
+ep 26 step 300 loss 0.0850 l1 0.0370 grad 0.0143 reg 0.0113
+ep 26 step 350 loss 0.0848 l1 0.0303 grad 0.0111 reg 0.0091
+ep 26 step 400 loss 0.0849 l1 0.0327 grad 0.0116 reg 0.0117
+[val] ep 26 PSNR 24.0523 SSIM 0.7065 HP 0.906 (train 27s, val 8s)
+ep 27 step 001 loss 0.0856 l1 0.0346 grad 0.0129 reg 0.0116
+ep 27 step 050 loss 0.0850 l1 0.0392 grad 0.0144 reg 0.0125
+ep 27 step 100 loss 0.0868 l1 0.0326 grad 0.0115 reg 0.0097
+ep 27 step 150 loss 0.0846 l1 0.0374 grad 0.0137 reg 0.0135
+ep 27 step 200 loss 0.0851 l1 0.0374 grad 0.0141 reg 0.0126
+ep 27 step 250 loss 0.0864 l1 0.0385 grad 0.0142 reg 0.0118
+ep 27 step 300 loss 0.0835 l1 0.0340 grad 0.0124 reg 0.0113
+ep 27 step 350 loss 0.0859 l1 0.0381 grad 0.0139 reg 0.0120
+ep 27 step 400 loss 0.0864 l1 0.0366 grad 0.0133 reg 0.0135
+[val] ep 27 PSNR 24.0415 SSIM 0.7065 HP 0.909 (train 27s, val 8s)
+ep 28 step 001 loss 0.0820 l1 0.0350 grad 0.0134 reg 0.0132
+ep 28 step 050 loss 0.0854 l1 0.0365 grad 0.0132 reg 0.0110
+ep 28 step 100 loss 0.0875 l1 0.0339 grad 0.0125 reg 0.0127
+ep 28 step 150 loss 0.0881 l1 0.0430 grad 0.0161 reg 0.0137
+ep 28 step 200 loss 0.0863 l1 0.0309 grad 0.0112 reg 0.0124
+ep 28 step 250 loss 0.0831 l1 0.0342 grad 0.0125 reg 0.0106
+ep 28 step 300 loss 0.0857 l1 0.0365 grad 0.0132 reg 0.0120
+ep 28 step 350 loss 0.0848 l1 0.0310 grad 0.0111 reg 0.0093
+ep 28 step 400 loss 0.0863 l1 0.0314 grad 0.0117 reg 0.0094
+[val] ep 28 PSNR 24.0516 SSIM 0.7064 HP 0.905 (train 27s, val 8s)
+ep 29 step 001 loss 0.0986 l1 0.0389 grad 0.0148 reg 0.0118
+ep 29 step 050 loss 0.0844 l1 0.0390 grad 0.0143 reg 0.0155
+ep 29 step 100 loss 0.0823 l1 0.0329 grad 0.0130 reg 0.0126
+ep 29 step 150 loss 0.0871 l1 0.0361 grad 0.0134 reg 0.0105
+ep 29 step 200 loss 0.0872 l1 0.0322 grad 0.0115 reg 0.0116
+ep 29 step 250 loss 0.0871 l1 0.0338 grad 0.0117 reg 0.0101
+ep 29 step 300 loss 0.0857 l1 0.0411 grad 0.0150 reg 0.0139
+ep 29 step 350 loss 0.0858 l1 0.0355 grad 0.0140 reg 0.0146
+ep 29 step 400 loss 0.0844 l1 0.0365 grad 0.0134 reg 0.0103
+[val] ep 29 PSNR 24.0374 SSIM 0.7065 HP 0.911 (train 27s, val 8s)
+ep 30 step 001 loss 0.1166 l1 0.0458 grad 0.0172 reg 0.0169
+ep 30 step 050 loss 0.0851 l1 0.0348 grad 0.0129 reg 0.0124
+ep 30 step 100 loss 0.0839 l1 0.0332 grad 0.0120 reg 0.0107
+ep 30 step 150 loss 0.0861 l1 0.0338 grad 0.0123 reg 0.0109
+ep 30 step 200 loss 0.0849 l1 0.0357 grad 0.0128 reg 0.0121
+ep 30 step 250 loss 0.0868 l1 0.0272 grad 0.0103 reg 0.0096
+ep 30 step 300 loss 0.0834 l1 0.0323 grad 0.0122 reg 0.0119
+ep 30 step 350 loss 0.0850 l1 0.0388 grad 0.0141 reg 0.0131
+ep 30 step 400 loss 0.0868 l1 0.0347 grad 0.0125 reg 0.0113
+[val] ep 30 PSNR 24.0366 SSIM 0.7063 HP 0.909 (train 27s, val 8s)
+done. best val psnr 24.077668762207033

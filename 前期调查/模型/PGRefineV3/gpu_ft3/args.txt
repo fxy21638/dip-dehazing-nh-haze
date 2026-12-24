@@ -1,0 +1,1 @@
+{'run': 'gpu_ft3', 'epochs': 30, 'steps': 400, 'patch': 128, 'batch': 16, 'base': 32, 'lr': 0.001, 'threads': 8, 'seed': 42, 'init': '', 'device': 'cuda', 'df_dir': 'out/ft3', 'df_pattern': '{id}_dfft.png', 'data_dir': 'data', 'out_root': '/root/autodl-tmp/nh'}

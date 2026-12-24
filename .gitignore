@@ -34,3 +34,14 @@ Thumbs.db
 前期调查/模型/PGRefine/fold0_stage2/
 前期调查/模型/PGRefine/preview_*.jpg
 前期调查/图/全量55张对比/
+
+# --- 第三轮（2026-12-24）：云端回收产物、逐轮权重与推理输出（体积大或可由脚本重建；只保留关键小权重与日志） ---
+前期调查/模型/云算力_round3/
+前期调查/模型/DFVariants/
+前期调查/模型/PGRefineV3/pred_*/
+前期调查/模型/PGRefineV3/run1/
+前期调查/模型/PGRefineV3/gpu_ft3_b48/
+前期调查/模型/PGRefineV3/gpu_ft3/ep*.pt
+!前期调查/模型/PGRefineV3/gpu_ft3/ep29.pt
+前期调查/图/第三轮/全量55张_新模型清晰版/
+前期调查/图/第三轮/全量55张_新模型指标版/
