@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.npy
+*.part
+.cudaenv/
+.venv/
+**/cache/
+MCT12/全场景/records/
+Dehamer/rtx8/Dense-Haze/
+Dehamer/rtx9/结果/
+MCT*/结果/*/

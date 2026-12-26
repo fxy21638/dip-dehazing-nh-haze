@@ -1,0 +1,6 @@
+torch>=2.6
+numpy
+opencv-python
+Pillow
+scipy
+scikit-image==0.25.2
