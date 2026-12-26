@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>去雾对比 · 60 个场景</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#1d302d;font:15px/1.55 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1540px;margin:auto;padding:22px 3vw 60px}header,.bar,.tag{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}h1,h2,p{margin:0}h1{font-size:28px;letter-spacing:.02em}h2{font-size:19px}p,.tag{color:#526965;font-size:13px;margin:7px 0}a{color:#006655;text-underline-offset:4px}nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+button,select{font:inherit;background:#fff;color:inherit;border:1px solid #ccd7d2;border-radius:6px;padding:6px 10px;cursor:pointer}button:hover,select:hover{border-color:#006d57}button.go,.chosen select{background:#006653;color:white}section{margin-top:18px;border-top:1px solid #cbd8d2;padding-top:16px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.cards div{background:white;padding:12px 18px;border-radius:8px}.cards span,.cards small{display:block;color:#54675e;font-size:13px}.cards strong{font-size:24px}.pos{color:#057053!important}.neg{color:#aa4625!important}
+#rail{display:flex;gap:8px;overflow-x:auto;padding:5px 1px 9px}#rail button{flex:0 0 100px;padding:3px;position:relative}#rail img{display:block;width:100%;border-radius:3px}#rail span{position:absolute;left:6px;bottom:6px;color:white;background:#102925d9;font-size:12px;border-radius:3px;padding:0 5px}#rail .sel{outline:2px solid #078b70;outline-offset:-2px}
+#strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}article{min-width:0}article select{width:100%;margin-bottom:6px}.full,.crop{position:relative;overflow:hidden;background:#dbe3df;aspect-ratio:4/3}.full img{width:100%;display:block;cursor:crosshair}.box{position:absolute;width:25%;height:20%;border:2px solid #ffd669;box-shadow:0 0 0 1px #1f3235a3;pointer-events:none}.crop{aspect-ratio:5/3;margin-top:8px}.crop img{position:absolute;width:400%}
+.scroll{overflow:auto;max-height:620px;margin:9px 0}table{white-space:nowrap;border-collapse:separate;border-spacing:0;width:100%;background:white;font-size:14px}th,td{text-align:right;padding:9px 12px;border-bottom:1px solid #e2e8e4}th{background:#e3ebe6;color:#294840;position:sticky;top:0}th:first-child,td:first-child{text-align:left}tr.hi{background:#d9f0e7;color:#005f4c;font-weight:bold}.jump{border:none;padding:0;background:none;color:#006352;text-decoration:underline}.row:hover{background:#eef4f0}.thin{font-size:13px}.strong{color:#006653;font-weight:bold}
+@media(max-width:900px){main{padding:12px}.cards{grid-template-columns:1fr 1fr}#strip{grid-template-columns:1fr 1fr}article:last-child{grid-column:span 2;width:65%;margin:auto}h1{font-size:22px}.cards strong{font-size:20px}.cards div{padding:9px}button,select{font-size:13px}.tag{font-size:12px}th,td{padding:7px}}
+</style></head><body><main>
+<header><h1>图像去雾　<span class="strong">60 个场景</span></h1><nav class="thin"><a href="#overview">分组均值</a><a href="#list">逐图排名</a><a href="#gh">GitHub 对照</a><a href="逐图完整指标.csv">原始数据</a></nav></header>
+<p>55 张 NH-HAZE 与 5 张 Dense-Haze，指标取自 1600 × 1200 原图。页面采用 480 × 360 压缩预览，细节请查看原尺寸裁剪。分组沿用第十至十二版的训练划分。</p>
+<section><p><b>除图 52、55 外的 58 张</b>　与十一版相比，十二版在 44 张图上 SSIM 略升，51 张图的色差略增。选“留出其余8张”可单独查看未参与本轮训练和选权重的 3 张 NH-HAZE 与 5 张 Dense-Haze。</p><a href="代表场景局部对照.png">查看六个场景的原尺寸裁剪</a></section>
+<section><div class="bar"><nav><label>范围　<select id="group"></select></label><label>排序　<select id="order"><option value="id">按编号</option><option value="best">第十二版 PSNR 从高到低</option><option value="bad">第十二版 PSNR 从低到高</option><option value="gain">SSIM 增幅最大</option><option value="drop">SSIM 降幅最大</option><option value="haze">极浓雾占比最高</option><option value="color">色差最大</option></select></label></nav><b id="amount"></b></div>
+<div class="cards" id="cards"></div><p id="info"></p></section>
+<section id="view"><div class="bar"><h2 id="scene"></h2><nav><button id="prev">← 上一张</button><select id="sid" aria-label="图号"></select><button id="next">下一张 →</button></nav></div>
+<div id="rail"></div>
+<nav><button class="go" id="default">十一版与十二版</button><button id="detail">默认与增强</button><button id="history">九版、十版与十二版</button><button id="raw">有雾与去雾</button><button id="depth">雾区与深度</button><button id="reset">还原选区</button><a id="sheet" target="_blank">打开本组大图</a></nav>
+<div id="strip"></div><p id="hint"></p>
+<p>点击任一整图，同步放大对应原图 400 × 240 像素的区域。默认选区优先覆盖有细节的极浓雾位置。雾区示意中红色为极浓雾，黄色为其余浓雾。相对深度中黄色偏近，紫色偏远。</p>
+<div class="bar"><h2 id="current"></h2><span class="thin" id="percent"></span></div><div id="local" class="scroll"></div></section>
+<section id="overview"><h2 id="avgt"></h2><div id="avg" class="scroll"></div>
+<p>整图 SSIM 按 RGB 计算，色差为 ΔE00。极浓雾区域按有雾输入统一估算，局部 SSIM 使用亮度通道，色度误差只计 Lab 的 a、b 分量。高频强度比接近 1 说明细节能量接近参考，需结合高频误差和余弦相似度判断是否准确。缺失的区域显示为 —，不计入区域均值。</p></section>
+<section id="list"><div class="bar"><h2>逐图结果与变化</h2><a href="#view">返回图片</a></div><p>列出第十二版默认结果，变化量为第十二版减第十一版。点图号打开对应的原图和局部对照。</p><div class="scroll" id="rows"></div></section>
+<section id="gh"><h2>GitHub 项目对照　·　固定为 NH-HAZE 51–55</h2><div class="scroll" id="outside"></div><details><summary>展开 51–55 逐图比较</summary><div class="scroll" id="byid"></div></details><p>GitHub 分数来自 <a href="https://github.com/fxy21638/dip-dehazing-nh-haze/tree/main/前期调查/数据/metrics_v2">仓库公布的逐图分数</a>。未在本机复跑，其他场景及局部指标没有可比数据。</p></section>
+<section><nav><a href="代表场景局部对照.png">六个场景原尺寸局部</a><a href="分组汇总.csv">分组汇总</a><a href="逐图对比.csv">逐图对比</a><a href="版本变化统计.csv">升降统计</a><a href="../结果/汇总.csv">固定深度消融实验</a><a href="#">回到顶部</a></nav></section>
+</main><script src="data.js"></script><script>
+const $=s=>document.getElementById(s), {scenes:S,groups:G,names:M,gh}=archive
+const labels=['有雾输入','第九版','第十版','第十一版','十一版保纹理','第十二版','十二版增强']
+const label=k=>labels[M.indexOf(k)]||k
+const keys=['PSNR','RGB_SSIM','DE00','Extreme_SSIM','Extreme_Chroma','Extreme_HF_RMSE','Extreme_HF_cos','Extreme_HF_ratio']
+const heads=['PSNR ↑ dB','RGB SSIM ↑','ΔE00 ↓','极浓雾 SSIM ↑','色度误差 ↓','高频误差 ↓','高频余弦 ↑','高频强度比 ≈ 1']
+const digits=[3,5,4,5,4,4,5,4]
+const fmt=(x,n=3)=>Number.isFinite(x)?x.toFixed(n):'—',signed=(x,n)=>x==null?'—':(x>0?'+':'')+fmt(x,n)
+const average=a=>{a=a.filter(Number.isFinite);return a.length?a.reduce((x,y)=>x+y,0)/a.length:null}
+const val=(s,i,k)=>S[s].data[M[i]][k],v=(s,k)=>val(s,5,k),diff=(s,k)=>v(s,k)==null?null:v(s,k)-val(s,3,k)
+const avg=(range,i,k)=>average(range.map(s=>val(s,i,k)))
+const table=(h,rows)=>'<table><thead><tr>'+h.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([c,...r])=>'<tr class="'+c+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+const scores=(range)=>table(['方法',...heads],M.map((m,i)=>[i===5?'hi':'',label(m),...keys.map((k,j)=>fmt(avg(range,i,k),digits[j]))]))
+for(const g of ['全部场景','其他58张','留出其余8张','原验证集','Dense-Haze','开发集','近似视角','训练集','NH全部'])$('group').add(new Option(g,g))
+let ids=[],id='N51',point,columns=[]
+function place(x,y){
+ x=Math.min(1200,Math.max(0,Math.round(x)));y=Math.min(960,Math.max(0,Math.round(y)));point=[x,y]
+ for(let c of columns){
+ c.box.style.left=x/16+'%';c.box.style.top=y/12+'%';c.crop.style.left=-x/4+'%';c.crop.style.top=-y/2.4+'%';c.cap.textContent='左上角 ('+x+', '+y+')'
+ }}
+function pictures(){for(const c of columns)c.link.href=c.full.src=c.crop.src=S[id].paths[c.pick.value];place(...(point||S[id].roi))}
+for(let i=0;i<3;i++){
+ const el=document.createElement('article');if(i===1)el.className='chosen'
+ el.innerHTML='<select aria-label="选择图片"></select><div class="full"><img alt="场景"><div class="box"></div></div><div class="crop"><img alt="局部"></div><div class="tag"><span></span><a target="_blank">查看预览</a></div>'
+ $('strip').append(el)
+ const find=t=>el.querySelector(t),c={pick:find('select'),full:find('.full img'),box:find('.box'),crop:find('.crop img'),link:find('a'),cap:find('span')}
+ for(const m of Object.keys(S[id].paths))c.pick.add(new Option(label(m),m))
+ c.pick.onchange=pictures
+ c.full.onclick=e=>{const r=c.full.getBoundingClientRect();place(1600*(e.clientX-r.left)/r.width-200,1200*(e.clientY-r.top)/r.height-120)}
+ columns.push(c)
+}
+const preset=(a,b,c='无雾参考')=>{[a,b,c].forEach((m,i)=>columns[i].pick.value=m);pictures()}
+$('default').onclick=()=>preset(M[3],M[5]);$('detail').onclick=()=>preset(M[5],M[6]);$('history').onclick=()=>preset(M[1],M[2],M[5])
+$('raw').onclick=()=>preset(M[0],M[5]);$('depth').onclick=()=>preset('雾区示意','相对深度',M[5]);$('reset').onclick=()=>place(...S[id].roi)
+function show(s){
+ id=s;point=null;$('sid').value=s;$('scene').textContent=s+'　·　'+S[s].group
+ $('sheet').href='全图对照/'+String(S[s].page).padStart(2,'0')+'.jpg'
+ const pct=v(s,'Extreme_pixels')/19200
+ $('percent').textContent='浓雾 '+fmt(v(s,'Dense_pixels')/19200,2)+'%　极浓雾 '+fmt(pct,3)+'%'+(pct<1?'　覆盖较小，谨慎解读':'')
+ $('current').textContent=s+' 逐图指标';$('local').innerHTML=scores([s])
+ $('hint').textContent='第十二版相比第十一版　PSNR '+signed(diff(s,'PSNR'),4)+' dB　SSIM '+signed(diff(s,'RGB_SSIM'),6)+'　ΔE00 '+signed(diff(s,'DE00'),4)+'　极浓雾高频误差 '+signed(diff(s,'Extreme_HF_RMSE'),4)
+ const rail=$('rail');for(let child of rail.children)child.className=child.dataset.key===s?'sel':''
+ const focus=rail.children[ids.indexOf(s)];rail.scrollLeft=focus.offsetLeft-rail.offsetLeft-rail.clientWidth/2+50
+ pictures()
+}
+function move(n){show(ids[(ids.indexOf(id)+n+ids.length)%ids.length])}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('sid').onchange=()=>show($('sid').value)
+function render(){
+ const g=$('group').value,o=$('order').value
+ ids=[...G[g]].sort((a,b)=>a.localeCompare(b))
+ const key={best:s=>-v(s,'PSNR'),bad:s=>v(s,'PSNR'),gain:s=>-diff(s,'RGB_SSIM'),drop:s=>diff(s,'RGB_SSIM'),color:s=>-v(s,'DE00'),haze:s=>-v(s,'Extreme_pixels')}[o]
+ if(key)ids.sort((a,b)=>key(a)-key(b))
+ $('sid').replaceChildren();$('rail').replaceChildren()
+ for(const s of ids){$('sid').add(new Option(s,s));const b=document.createElement('button');b.dataset.key=s;b.innerHTML='<img alt="" src="'+S[s].thumb+'"><span>'+s+'</span>';b.onclick=()=>show(s);$('rail').append(b)}
+ $('amount').textContent='共 '+ids.length+' 张'
+ $('cards').innerHTML=[0,1,2,5].map(j=>{let a=avg(ids,5,keys[j]),b=avg(ids,3,keys[j]),delta=a==null?null:a-b
+ return '<div><span>'+['平均 PSNR','平均 RGB SSIM','平均色差 ΔE00','极浓雾高频误差'][[0,1,2,5].indexOf(j)]+'</span><strong>'+fmt(a,digits[j])+'</strong><small class="'+(delta*(j<2?1:-1)>0?'pos':'neg')+'">相比十一版 '+signed(delta,digits[j]+1)+'</small></div>'}).join('')
+ $('info').textContent='上方为第十二版默认输出。'+({'训练集':'训练图用于更新权重。','原验证集':'五张图未用于本轮更新，历次版本已多次观察。','Dense-Haze':'额外五张实拍浓雾图。','留出其余8张':'剔除图 52、55 后的三张 NH-HAZE 和五张 Dense-Haze。','近似视角':'近似取景图已排除在训练与开发集之外。','开发集':'九张开发图用于选择权重。'}[g]||'包含训练图，均值仅作描述。评估泛化请单独查看原验证集和 Dense-Haze。')
+ $('avgt').textContent=g+'　·　'+ids.length+' 张等权均值'
+ $('avg').innerHTML=scores(ids)
+ $('rows').innerHTML=table(['场景','分组','极浓雾占比','PSNR','变化 dB','SSIM','变化','ΔE00','变化','极浓雾高频误差','变化'],ids.map(s=>['row','<button class="jump" data-id="'+s+'">'+s+'</button>',S[s].group,fmt(v(s,'Extreme_pixels')/19200,2)+'%',...[0,1,2,5].flatMap(j=>[fmt(v(s,keys[j]),digits[j]),signed(diff(s,keys[j]),digits[j]+1)])]))
+ document.querySelectorAll('.jump').forEach(b=>b.onclick=()=>{show(b.dataset.id);$('view').scrollIntoView()})
+ show(o==='id'&&ids.includes(id)?id:ids[0])
+}
+$('group').onchange=$('order').onchange=render
+$('outside').innerHTML=table(['版本',...heads.slice(0,3)],[[2,3,4,5,6].map(i=>[i===5?'hi':'',label(M[i]),...keys.slice(0,3).map((k,j)=>fmt(avg(G['原验证集'],i,k),digits[j]))]),['GitHub ep13','GitHub ep29'].map(name=>['',name,...['psnr','ssim','de00_mean'].map((k,j)=>fmt(average(gh.filter(r=>r.Method===name).map(r=>Number(r[k]))),digits[j]))])].flat())
+$('byid').innerHTML=table(['图号','版本',...heads.slice(0,3)],G['原验证集'].flatMap(s=>[
+ ...[2,3,5,6].map(i=>[i===5?'hi':'',s,label(M[i]),...keys.slice(0,3).map((k,j)=>fmt(val(s,i,k),digits[j]))]),
+ ...gh.filter(r=>Number(r.ID)===Number(s.slice(1))).map(r=>['',s,r.Method,...['psnr','ssim','de00_mean'].map((k,j)=>fmt(Number(r[k]),digits[j]))])
+]))
+$('default').onclick();render()
+</script></body></html>
